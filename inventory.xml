@@ -757,6 +757,18 @@
       <stock_quantity>0</stock_quantity>
       <date></date>
     </offer>
+    <offer id="5295175-58">
+      <article>5295175-58</article>
+      <price>1</price>
+      <stock_quantity>0</stock_quantity>
+      <date></date>
+    </offer>
+    <offer id="5295175-62">
+      <article>5295175-62</article>
+      <price>1</price>
+      <stock_quantity>0</stock_quantity>
+      <date></date>
+    </offer>
     <offer id="5295181-46">
       <article>5295181-46</article>
       <price>1</price>
@@ -1440,6 +1452,18 @@
       <price>1</price>
       <stock_quantity>1158</stock_quantity>
       <date>01.12.2026</date>
+    </offer>
+    <offer id="5340998-02">
+      <article>5340998-02</article>
+      <price>1</price>
+      <stock_quantity>0</stock_quantity>
+      <date></date>
+    </offer>
+    <offer id="5340999-01">
+      <article>5340999-01</article>
+      <price>1</price>
+      <stock_quantity>0</stock_quantity>
+      <date></date>
     </offer>
     <offer id="5341008-01">
       <article>5341008-01</article>
@@ -4558,7 +4582,7 @@
     <offer id="5854042-56">
       <article>5854042-56</article>
       <price>1</price>
-      <stock_quantity>333</stock_quantity>
+      <stock_quantity>343</stock_quantity>
       <date>01.12.2026</date>
     </offer>
     <offer id="5854288-01">
@@ -5206,7 +5230,7 @@
     <offer id="5904292-01">
       <article>5904292-01</article>
       <price>1</price>
-      <stock_quantity>8</stock_quantity>
+      <stock_quantity>6</stock_quantity>
       <date>01.12.2026</date>
     </offer>
     <offer id="5904374-01">
@@ -6877,6 +6901,18 @@
       <stock_quantity>1</stock_quantity>
       <date>01.12.2026</date>
     </offer>
+    <offer id="5963037-54">
+      <article>5963037-54</article>
+      <price>1</price>
+      <stock_quantity>0</stock_quantity>
+      <date></date>
+    </offer>
+    <offer id="5963037-58">
+      <article>5963037-58</article>
+      <price>1</price>
+      <stock_quantity>0</stock_quantity>
+      <date></date>
+    </offer>
     <offer id="5963038-46">
       <article>5963038-46</article>
       <price>1</price>
@@ -7276,7 +7312,7 @@
     <offer id="5974689-01">
       <article>5974689-01</article>
       <price>1</price>
-      <stock_quantity>129</stock_quantity>
+      <stock_quantity>131</stock_quantity>
       <date>01.12.2026</date>
     </offer>
     <offer id="5974690-01">
@@ -10459,12 +10495,6 @@
       <stock_quantity>0</stock_quantity>
       <date>27.12.2026</date>
     </offer>
-    <offer id="9705181-14">
-      <article>9705181-14</article>
-      <price>1</price>
-      <stock_quantity>0</stock_quantity>
-      <date></date>
-    </offer>
     <offer id="9705192-01">
       <article>9705192-01</article>
       <price>1</price>
@@ -11226,6 +11256,18 @@
       <price>1</price>
       <stock_quantity>3</stock_quantity>
       <date>01.12.2026</date>
+    </offer>
+    <offer id="9707221-01">
+      <article>9707221-01</article>
+      <price>1</price>
+      <stock_quantity>0</stock_quantity>
+      <date></date>
+    </offer>
+    <offer id="9707224-01">
+      <article>9707224-01</article>
+      <price>1</price>
+      <stock_quantity>0</stock_quantity>
+      <date></date>
     </offer>
     <offer id="9707225-01">
       <article>9707225-01</article>
