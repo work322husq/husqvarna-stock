@@ -979,12 +979,6 @@
       <stock_quantity>0</stock_quantity>
       <date></date>
     </offer>
-    <offer id="5295189-52">
-      <article>5295189-52</article>
-      <price>1</price>
-      <stock_quantity>0</stock_quantity>
-      <date></date>
-    </offer>
     <offer id="5295189-53">
       <article>5295189-53</article>
       <price>1</price>
@@ -1626,6 +1620,12 @@
       <price>1</price>
       <stock_quantity>0</stock_quantity>
       <date>08.01.2027</date>
+    </offer>
+    <offer id="5361601-54">
+      <article>5361601-54</article>
+      <price>1</price>
+      <stock_quantity>0</stock_quantity>
+      <date></date>
     </offer>
     <offer id="5362534-01">
       <article>5362534-01</article>
@@ -4519,12 +4519,6 @@
       <stock_quantity>0</stock_quantity>
       <date>22.01.2027</date>
     </offer>
-    <offer id="5852105-01">
-      <article>5852105-01</article>
-      <price>1</price>
-      <stock_quantity>0</stock_quantity>
-      <date></date>
-    </offer>
     <offer id="5852105-02">
       <article>5852105-02</article>
       <price>1</price>
@@ -4683,12 +4677,6 @@
     </offer>
     <offer id="5860835-01">
       <article>5860835-01</article>
-      <price>1</price>
-      <stock_quantity>0</stock_quantity>
-      <date></date>
-    </offer>
-    <offer id="5860845-01">
-      <article>5860845-01</article>
       <price>1</price>
       <stock_quantity>0</stock_quantity>
       <date></date>
@@ -5442,6 +5430,12 @@
       <price>1</price>
       <stock_quantity>0</stock_quantity>
       <date>08.01.2027</date>
+    </offer>
+    <offer id="5932543-42">
+      <article>5932543-42</article>
+      <price>1</price>
+      <stock_quantity>0</stock_quantity>
+      <date></date>
     </offer>
     <offer id="5932583-03">
       <article>5932583-03</article>
@@ -10801,12 +10795,6 @@
       <stock_quantity>111</stock_quantity>
       <date>04.12.2026</date>
     </offer>
-    <offer id="9706203-02">
-      <article>9706203-02</article>
-      <price>1</price>
-      <stock_quantity>0</stock_quantity>
-      <date></date>
-    </offer>
     <offer id="9706203-04">
       <article>9706203-04</article>
       <price>1</price>
@@ -10848,12 +10836,6 @@
       <price>1</price>
       <stock_quantity>0</stock_quantity>
       <date>02.04.2027</date>
-    </offer>
-    <offer id="9706213-02">
-      <article>9706213-02</article>
-      <price>1</price>
-      <stock_quantity>0</stock_quantity>
-      <date></date>
     </offer>
     <offer id="9706214-02">
       <article>9706214-02</article>
