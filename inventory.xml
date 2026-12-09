@@ -757,12 +757,6 @@
       <stock_quantity>0</stock_quantity>
       <date></date>
     </offer>
-    <offer id="5295175-62">
-      <article>5295175-62</article>
-      <price>1</price>
-      <stock_quantity>0</stock_quantity>
-      <date></date>
-    </offer>
     <offer id="5295181-46">
       <article>5295181-46</article>
       <price>1</price>
@@ -1177,6 +1171,12 @@
       <stock_quantity>26</stock_quantity>
       <date>10.12.2026</date>
     </offer>
+    <offer id="5299075-42">
+      <article>5299075-42</article>
+      <price>1</price>
+      <stock_quantity>0</stock_quantity>
+      <date></date>
+    </offer>
     <offer id="5299371-01">
       <article>5299371-01</article>
       <price>1</price>
@@ -1398,12 +1398,6 @@
       <price>1</price>
       <stock_quantity>3</stock_quantity>
       <date>10.12.2026</date>
-    </offer>
-    <offer id="5314280-42">
-      <article>5314280-42</article>
-      <price>1</price>
-      <stock_quantity>0</stock_quantity>
-      <date></date>
     </offer>
     <offer id="5314506-01">
       <article>5314506-01</article>
@@ -4465,12 +4459,6 @@
       <stock_quantity>0</stock_quantity>
       <date>28.01.2027</date>
     </offer>
-    <offer id="5842237-02">
-      <article>5842237-02</article>
-      <price>1</price>
-      <stock_quantity>0</stock_quantity>
-      <date></date>
-    </offer>
     <offer id="5842240-01">
       <article>5842240-01</article>
       <price>1</price>
@@ -4746,12 +4734,6 @@
       <price>1</price>
       <stock_quantity>0</stock_quantity>
       <date>14.01.2027</date>
-    </offer>
-    <offer id="5865955-03">
-      <article>5865955-03</article>
-      <price>1</price>
-      <stock_quantity>0</stock_quantity>
-      <date></date>
     </offer>
     <offer id="5866365-01">
       <article>5866365-01</article>
@@ -5443,6 +5425,12 @@
       <stock_quantity>0</stock_quantity>
       <date>28.01.2027</date>
     </offer>
+    <offer id="5932531-42">
+      <article>5932531-42</article>
+      <price>1</price>
+      <stock_quantity>0</stock_quantity>
+      <date></date>
+    </offer>
     <offer id="5932538-01">
       <article>5932538-01</article>
       <price>1</price>
@@ -5586,12 +5574,6 @@
       <price>1</price>
       <stock_quantity>3</stock_quantity>
       <date>10.12.2026</date>
-    </offer>
-    <offer id="5950028-46">
-      <article>5950028-46</article>
-      <price>1</price>
-      <stock_quantity>0</stock_quantity>
-      <date></date>
     </offer>
     <offer id="5950117-01">
       <article>5950117-01</article>
@@ -7909,12 +7891,6 @@
       <stock_quantity>0</stock_quantity>
       <date>14.01.2027</date>
     </offer>
-    <offer id="5976632-10">
-      <article>5976632-10</article>
-      <price>1</price>
-      <stock_quantity>0</stock_quantity>
-      <date></date>
-    </offer>
     <offer id="5976688-21">
       <article>5976688-21</article>
       <price>1</price>
@@ -7972,7 +7948,7 @@
     <offer id="5976689-22">
       <article>5976689-22</article>
       <price>1</price>
-      <stock_quantity>162</stock_quantity>
+      <stock_quantity>161</stock_quantity>
       <date>10.12.2026</date>
     </offer>
     <offer id="5976689-30">
@@ -8766,18 +8742,6 @@
       <price>1</price>
       <stock_quantity>0</stock_quantity>
       <date>08.04.2027</date>
-    </offer>
-    <offer id="9607100-38">
-      <article>9607100-38</article>
-      <price>1</price>
-      <stock_quantity>0</stock_quantity>
-      <date></date>
-    </offer>
-    <offer id="9607100-41">
-      <article>9607100-41</article>
-      <price>1</price>
-      <stock_quantity>0</stock_quantity>
-      <date></date>
     </offer>
     <offer id="9619301-33">
       <article>9619301-33</article>
@@ -9906,6 +9870,12 @@
       <price>1</price>
       <stock_quantity>2</stock_quantity>
       <date>10.12.2026</date>
+    </offer>
+    <offer id="9678622-01">
+      <article>9678622-01</article>
+      <price>1</price>
+      <stock_quantity>0</stock_quantity>
+      <date></date>
     </offer>
     <offer id="9678635-02">
       <article>9678635-02</article>
